@@ -64,31 +64,8 @@ The team used Git commands to manage the project:
 | Merge changes            | `git merge branch-name`               |
 | Create a release tag     | `git tag -a v1.0 -m "Version 1.0"`    |
 
-### Repository collaboration evidence
 
-The following evidence should be included in the project submission:
 
-1. Screenshot of the GitHub repository showing its name and source code.
-2. Screenshot of the repository's branches showing the development branches.
-3. Screenshots of pull requests and their review/merge status, where applicable.
-4. Screenshots of commit history showing meaningful contributions from both members.
-5. Screenshot of the `TEAM.md` file showing the group details and member responsibilities.
-6. Screenshot showing the `v1.0` release tag on GitHub.
-
-The repository's existence and branch structure demonstrate the use of version control. Pull-request reviews, issue tracking and individual contributions should only be claimed where supported by the actual GitHub records.
-
-## 8.3 Project release and versioning
-
-The project uses semantic-style version tagging to identify its release.
-
-| Item              | Details                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Project           | KYUCampusGrade                                                                                             |
-| Release version   | v1.0                                                                                                       |
-| Release type      | Initial project release                                                                                    |
-| Source repository | [https://github.com/Samwaithumbi/SPC2401-MUSKERTEERS](https://github.com/Samwaithumbi/SPC2401-MUSKERTEERS) |
-
-Version `v1.0` identifies the project version prepared for submission. The release tag must also be pushed to the remote GitHub repository so that it is available to the lecturer and other collaborators.
 
 ## 8.4 Individual contribution statement
 
@@ -102,7 +79,7 @@ Version `v1.0` identifies the project version prepared for submission. The relea
 4. Participated in project testing, integration or documentation activities as assigned.
 5. Contributed to the preparation of the final group assignment submission.
 
-**Signature:**
+**Signature:*w*
 
 **Date:** 29/11/2026
 
@@ -116,12 +93,7 @@ Version `v1.0` identifies the project version prepared for submission. The relea
 4. Contributed to notification management, subscription functionality and concurrency testing.
 5. Participated in project documentation, GitHub version control and preparation of the final submission.
 
-**Signature:**
+**Signature:*s*
 
 **Date:**   29/11/2026
-
-## 8.5 Conclusion
-
-The KYUCampusGrade project was developed collaboratively by Group 22 using Java, Java RMI, multithreading and GitHub-based version control. The project was organised into development branches to separate implementation activities and support integration and testing. Both members contributed to the development and preparation of the assignment, with individual responsibilities and contributions to be confirmed against the team's actual work and repository history.
-
 
